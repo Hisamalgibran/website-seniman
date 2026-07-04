@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Seniman </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">SENIMAN</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Hisam AL Gibran</h1>
+                    <p class="subtitle">Seniman Seni Rupa & Digital Desain Grafis</p>
+                    <p class="description">
+                        Saya Seorang Seniman yang bergerak di bidang seni rupa
+                        (baik dalam karya manual atau digital). Kebanyakan karya yang saya ciptakan berangkat dari
+                        realitas individual terhadap gejala atau fenomena yang terjadi di sekeliling saya
+                        (meliputi beragam lini sektoral: sosio-cultural,spiritualitas,tradisi anarkisme)
+                    </p>
+                    <a href="#portfolio" class="btn btn-primary">Lihat Karya Saya</a>
+                    <a href="#contact" class="btn btn-secondary">Kontak Saya</a>
+                </div>
+                <div class="hero-image">
+                     <img src="image/profil 2.jpeg" alt="Hisam Al Gibran- Seniman Profesional" class="profile-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">Tentang Saya</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="image/profil.jpeg" alt="Tentang Saya" class="about-image">
+                        <span>Artist</span>
+                    </div>
+                </div>
+                <div class="about-text">
+                    <h3>Seniman Profesional dengan Passion</h3>
+                    <p>
+                        Saya banyak memadukan paradigma lintas genre, dalam seni rupa untuk mendapatkan
+                        atmosfer kebebasan berekspresi dan horizon eksplorasi sejauh yang saya bisa.
+                    </p>
+                    <p>
+                        Alih-alih terpaku pada satu genre, saya lebih menyukai untuk mengkombinasikan atau
+                        mempertemukan beragam perspektif dalam seni rupa, sebagai manifesto dari apa yang
+                        saya pahami tentang substansi seni yang pada hakikatnya berwajah sama dengan kehidupan
+                        itu sendiri:merasakan secara nyata tanpa labelisasi atau perantara.
+                    </p>
+                    <div class="skills">
+                        <div class="skill-item">
+                            <span>Lukisan Minyak</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Digital Art</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>Sketsa</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 75%"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span>collage</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress" style="width: 90%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Portfolio Karya</h2>
+            <p class="section-subtitle">Koleksi karya seni terbaik saya</p>
+            
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="painting">Lukisan</button>
+                <button class="filter-btn" data-filter="digital">Digital Art</button>
+                <button class="filter-btn" data-filter="sketch">Sketsa</button>
+            </div>
+
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="painting">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">
+                            <img src="image/lukisan minyak 1.jpeg">
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Judul Karya Lukisan Kanvas 1 </h3>
+                        <p>Homo symbolicum, 2026</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="digital">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">
+                            <img src="image/digital 1.jpeg">
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Judul Karya Digital 1</h3>
+                        <p>Life is Tricky, 2025</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="sketch">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">
+                            <img src="image/sketsa.jpeg">
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Judul Karya Sketsa Pensil</h3>
+                        <p>Kaliyuga, 2026</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="painting">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">
+                            <img src="image/Akrilik.jpeg">
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Judul Karya Lukisan Akrilik</h3>
+                        <p>Kiyai Turangga Jati, 2026</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="digital">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">
+                            <img src="image/digital 2.jpeg">
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Judul Karya Lukisan Digital</h3>
+                        <p>Tricitta, 2025</p>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="sketch">
+                    <div class="portfolio-image">
+                        <div class="image-placeholder">
+                            <img src="image/sketsa 1.jpeg">
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <h3>Judul Karya Sketsa</h3>
+                        <p>Yama Jeruk, 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Layanan</h2>
+            <p class="section-subtitle">Apa yang saya tawarkan</p>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3>Custom Artwork</h3>
+                    <p>Karya seni custom sesuai dengan keinginan dan kebutuhan Anda, dari konsep hingga eksekusi.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🖼️</div>
+                    <h3>Commission Painting</h3>
+                    <p>Lukisan komisi untuk potret, landscape, atau tema khusus dengan sentuhan personal.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">💻</div>
+                    <h3>Digital Illustration</h3>
+                    <p>Ilustrasi digital untuk berbagai keperluan seperti buku, cover lagu, desain logo dan konten komersial.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🎓</div>
+                    <h3>Art Workshop</h3>
+                    <p>Kelas dan workshop seni rupa yang meliputi membuat painting,colage,graphic design.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Kontak Saya</h2>
+            <p class="section-subtitle">Mari berkolaborasi dan menciptakan karya bersama</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>📍 Alamat </h3>
+                        <p>Desa Kenalan, Borobudur<br>Magelang, Jawa Tengah, Indonesia</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>📧 Email</h3>
+                        <p>dereinzige0@gmail.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>📱 Telepon/Whatsapp</h3>
+                        <p>+62 889-8333-7192</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/hisamalgibran?igsh=MzRlODBiNWFlZA=="class="social-link">Instagram</a>
+                        <a href="https://www.facebook.com/Tschandala"class="social-link">Facebook</a>
+                       
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form action="https://formspree.io/f/mdaryygj" method="POST">
+                        <div class="form-group">
+                            <input type="text" placeholder="Nama Anda" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Subjek">
+                        </div>
+                        <div class="form-group">
+                            <textarea rows="5" placeholder="Pesan Anda" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Hisam Al Gibran</h3>
+                    <p>Seniman & Creator Digital</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#portfolio">Portfolio</a>
+                    <a href="#services">Services</a>
+                    <a href="#contact">Contact</a>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/hisamalgibran?igsh=MzRlODBiNWFlZA==">Instagram</a>
+                    <a href="https://www.facebook.com/Tschandala">Facebook</a>
+                   
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Artist Portfolio. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Mobile menu toggle
+        const burger = document.querySelector('.burger');
+        const navLinks = document.querySelector('.nav-links');
+
+        burger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            burger.classList.toggle('toggle');
+        });
+
+        // Portfolio filter
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.getAttribute('data-filter');
+
+                portfolioItems.forEach(item => {
+                    if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                        item.style.display = 'block';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Navbar scroll effect
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>
